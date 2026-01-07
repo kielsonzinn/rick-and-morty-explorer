@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>PesquisarEpisodioDesign.ui.qml</file>
+        <file>PesquisarEpisodio.qml</file>
+    </qresource>
+</RCC>
