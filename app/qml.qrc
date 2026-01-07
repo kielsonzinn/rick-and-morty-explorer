@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/EpisodeSearchDesign.ui.qml</file>
+        <file>qml/EpisodeSearch.qml</file>
+        <file>qml/EpisodeSearchLoading.qml</file>
+        <file>qml/EpisodeSearchSuccess.qml</file>
+        <file>qml/EpisodeSearchError.qml</file>
+        <file>qml/EpisodeSearchInput.qml</file>
+    </qresource>
+</RCC>
